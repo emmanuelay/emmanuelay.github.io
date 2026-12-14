@@ -27,4 +27,4 @@ MCP server that exposes Yahoo Finance data. Same idea as Börsdata MCP, but for 
 
 ## [Zwiki](https://github.com/emmanuelay/zwiki)
 
-A Zettelkasten-style wiki built with JavaScript. A lightweight tool for connected note-taking.
+A Zettelkasten-style wiki for any folder of markdown, built in Go. Browse, search and edit your notes in the browser, with backlinks and links that survive renames. More in [this post](/posts/zwiki/).
